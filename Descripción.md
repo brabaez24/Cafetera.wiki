@@ -1,4 +1,3 @@
-# Automatización de Máquina Dispensadora de Café
 ## Descripción del Proyecto
 
 Este proyecto tiene como objetivo automatizar el proceso de preparación de café en las máquinas dispensadoras de la empresa Café & Máquinas S.A., mejorando la eficiencia operativa y el control de inventario, se requiere utilizar software como Codesys y OpenPLC para realizar la programación ladder además de requerir la realización de una maqueta utilizando un Arduino UNO para ilustrar el sistema realizado. La automatización incluirá:
