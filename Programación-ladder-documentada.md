@@ -23,6 +23,20 @@ Se activa el temporizador `TMR_VASO` durante 2 segundos (`PTVASO`).
 **Salida:**  
 Se activa `DISPENSADOR_VASO` mientras `TMR_VASO.Q` esté en alto.
 
+
+## OpenPLC
+
+En OpenPLC el código quedo de la siguiente forma
+
+
+
+
+
+## CODESYS 
+
+En CODESYS el código Ladder es prácticamente igual al de OpenPLC con la diferencia de la realización del HMI quedando de la siguiente manera.
+
+
 ```ladder
 BTN_INICIO ────[ ]──── TON ────> TMR_VASO (PT: PTVASO = T#2s)
 TMR_VASO.Q ───────────────( ) DISPENSADOR_VASO
@@ -52,3 +66,7 @@ TMR_TINTO.Q ──(R) ESTADO_2
              └─(R) ESTADO_5
              └─(R) ESTADO_6
 
+
+```ladder
+
+asda
