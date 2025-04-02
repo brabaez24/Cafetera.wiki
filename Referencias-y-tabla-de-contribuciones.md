@@ -16,6 +16,6 @@
 
 | Nombre        | Rol                   | Actividades Realizadas |
 |--------------|----------------------|------------------------|
-| **Brayan Baez**   | Diseño | - Creación del HMI en CODESYS para el control de la cafetera. <br> - Implementación de la programación en OpenPLC <br> - Realización de la wiki <br> - Optimización y mejoras en la programación ladder de Codesys. |
-| **Luisa Niño**  | Maqueteado     | - Creación de la maqueta, diseño del circuito y cableado <br> - Asistencia en la creación del archivo de OpenPLC <br> - Asistencia en la creación de la programación Ladder |
-| **Brayan López** | Maqueteado y programador    | - Creación de la programación Ladder en CODESYS <br> - Asistencia en el maqueteado y cableado <br> - Realización de la wiki. |
+| **Brayan Baez**   | Diseño | - Creación del HMI en CODESYS para el control de la cafetera. <br> - Implementación de la programación en OpenPLC. <br> - Realización de la wiki. <br> - Optimización y mejoras en la programación ladder de Codesys. |
+| **Luisa Niño**  | Maqueteado     | - Creación de la maqueta, diseño del circuito y cableado. <br> - Asistencia en la creación del archivo de OpenPLC. <br> - Asistencia en la creación de la programación Ladder. |
+| **Brayan López** | Maqueteado y programador    | - Creación de la programación Ladder en CODESYS. <br> - Asistencia en el maqueteado y cableado. <br> - Realización de la wiki. |
