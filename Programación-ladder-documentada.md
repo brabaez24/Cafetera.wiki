@@ -52,16 +52,3 @@ TMR_TINTO.Q ──(R) ESTADO_2
              └─(R) ESTADO_5
              └─(R) ESTADO_6
 
-
-## OpenPLC
-
-En OpenPLC el código quedo de la siguiente forma
-
-
-[Imprimiendo Printout.pdf](https://github.com/user-attachments/files/19561171/Imprimiendo.Printout.pdf)
-
-
-## CODESYS 
-
-En CODESYS el código Ladder es prácticamente igual al de OpenPLC con la diferencia de la realización del HMI quedando de la siguiente manera.
-
