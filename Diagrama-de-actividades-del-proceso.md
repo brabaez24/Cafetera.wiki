@@ -3,8 +3,8 @@
 ```mermaid
 graph TD
     A[Inicio: Presionar BTN_INICIO] --> B[Activar dispensador de vaso (2s)]
-    B --> C{¿Sensor detecta vaso?}
-    C -- Sí --> D[Activar LED verde y pasar a siguiente estado]
+    B --> C{Sensor detecta vaso}
+    C -- Si --> D[Activar LED verde y pasar a siguiente estado]
     C -- No --> E[Activar LED rojo - Error - Fin del ciclo]
     D --> F[Activar dispensador de café molido (2s)]
     F --> G[Activar válvula de agua caliente (2s)]
