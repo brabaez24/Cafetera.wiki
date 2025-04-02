@@ -7,4 +7,4 @@
 📊 [Diagramas de circuito eléctrico](Diagramas-de-circuito-eléctrico)  
 💾 [Definición de variables](Definición-de-variables)  
 ✅ [Validación y Pruebas](Validación-y-Pruebas)  
-🎥 [Video Demostrativo](Video-Demostrativo)  
+📈 [Diagrama de actividades del proceso](Diagrama-de-actividades-del-proceso)  
