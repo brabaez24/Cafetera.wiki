@@ -16,6 +16,6 @@
 
 | Nombre        | Rol                   | Actividades Realizadas |
 |--------------|----------------------|------------------------|
-| **Juan Pérez**   | Desarrollador Backend | - Diseño y desarrollo de la base de datos en PostgreSQL. <br> - Implementación de APIs en Node.js para la comunicación con el frontend. <br> - Optimización de consultas SQL para mejorar el rendimiento. |
-| **María Gómez**  | Diseñadora UI/UX      | - Creación de prototipos en Figma para la interfaz de usuario. <br> - Definición de la experiencia de usuario (UX) con base en pruebas de usabilidad. <br> - Diseño de componentes gráficos y estilos visuales del sistema. |
-| **Brayan López** | Desarrollador HMI     | - Creación del HMI en CODESYS para el control de la cafetera. <br> - Implementación de animaciones de suministro de agua y café. <br> - Configuración de la lógica de control para el proceso automatizado. |
+| **Brayan Baez**   | Diseño | - Creación del HMI en CODESYS para el control de la cafetera. <br> - Implementación de la programación en OpenPLC <br> - Realización de la wiki <br> - Optimización y mejoras en la programación ladder de Codesys. |
+| **Luisa Niño**  | Maqueteado     | - Creación de la maqueta, diseño del circuito y cableado <br> - Asistencia en la creación del archivo de OpenPLC <br> - Asistencia en la creación de la programación Ladder |
+| **Brayan López** | Maqueteado y programador    | - Creación de la programación Ladder en Codesys <br> - Asistencia en el maqueteado y cableado <br> - Realización de la wiki. |
