@@ -67,6 +67,5 @@ TMR_TINTO.Q ──(R) ESTADO_2
              └─(R) ESTADO_6
 
 
-```ladder
+ladder```
 
-asda
