@@ -1,32 +1,40 @@
-## Tabla de Variables
+## Tabla de Variables Principales
 
-A continuación se describen todas las variables utilizadas en la lógica Ladder, indicando su tipo de dato, función dentro del sistema y uso en cada etapa del proceso:
+| **Nombre**              | **Tipo**   | **Dirección en OpenPLC**                         | **Descripción**                                         |
+|--------------------------|------------|--------------------------------------------------|---------------------------------------------------------|
+| `BTN_INICIO`             | `BOOL`     | `CONFIG0.RES0.INSTANCE0.BTN_INICIO`              | Botón para iniciar el proceso                           |
+| `SENSOR_VASO`            | `BOOL`     | `CONFIG0.RES0.INSTANCE0.SENSOR_VASO`             | Sensor para detectar si hay un vaso                     |
+| `LED_EN_VERDE`           | `BOOL`     | `CONFIG0.RES0.INSTANCE0.LED_EN_VERDE`            | LED indicador de proceso correcto                       |
+| `LED_EN_ROJO`            | `BOOL`     | `CONFIG0.RES0.INSTANCE0.LED_EN_ROJO`             | LED indicador de error por ausencia de vaso             |
+| `DISPENSADOR_VASO`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.DISPENSADOR_VASO`        | Activa servomotor de vaso                               |
+| `DISPENSADOR_CAFE`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.DISPENSADOR_CAFE`        | Activa dispensador de café molido                       |
+| `DISPENSADOR_AGUA`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.DISPENSADOR_AGUA`        | Activa válvula de agua caliente                         |
+| `MEZCLADOR`              | `BOOL`     | `CONFIG0.RES0.INSTANCE0.MEZCLADOR`               | Motor agitador                                          |
+| `BOMBA_TINTO`            | `BOOL`     | `CONFIG0.RES0.INSTANCE0.BOMBA_TINTO`             | Activa bomba que sirve el café                          |
+| `CONTADOR_VASOS`         | `INT`      | `CONFIG0.RES0.INSTANCE0.CONTADOR_VASOS`          | Contador de vasos servidos                              |
+| `TRIG`                   | `R_TRIG`   | `CONFIG0.RES0.INSTANCE0.TRIG`                    | Detector de flanco positivo para contar                 |
 
-| **Nombre de Variable** | **Tipo de Dato** | **Descripción / Función**                                          | **Uso Principal**                |
-|------------------------|------------------|---------------------------------------------------------------------|----------------------------------|
-| `BTN_INICIO`           | `BOOL`           | Botón físico de inicio del proceso                                 | Paso 1                           |
-| `SENSOR_VASO`          | `BOOL`           | Sensor que detecta la presencia de un vaso                         | Paso 2                           |
-| `LED_EN_VERDE`         | `BOOL`           | Indicador verde (vaso detectado)                                   | Paso 2                           |
-| `LED_ROJO`             | `BOOL`           | Indicador rojo (error: vaso no detectado)                          | Paso 2                           |
-| `DISPENSADOR_VASO`     | `BOOL`           | Activa el servomotor que dispensa el vaso                          | Paso 1                           |
-| `DISPENSADOR_CAFE`     | `BOOL`           | Activa el motor/válvula de café molido                             | Paso 3                           |
-| `DISPENSADOR_AGUA`     | `BOOL`           | Activa la válvula de agua caliente                                 | Paso 4                           |
-| `MEZCLADOR`            | `BOOL`           | Activa el motor del agitador                                       | Paso 5                           |
-| `BOMBA_TINTO`          | `BOOL`           | Activa la bomba para servir el tinto                               | Paso 6                           |
-| `CONTADOR_VASOS`       | `INT`            | Acumula el número total de vasos servidos                          | Paso 6                           |
-| `TMR_VASO`             | `TON`            | Temporizador para dispensador de vaso                              | Paso 1                           |
-| `TMR_CAFE`             | `TON`            | Temporizador para dispensador de café molido                       | Paso 3                           |
-| `TMR_AGUA`             | `TON`            | Temporizador para dispensador de agua                              | Paso 4                           |
-| `TMR_MEZCLADOR`        | `TON`            | Temporizador para el mezclador                                     | Paso 5                           |
-| `TMR_TINTO`            | `TON`            | Temporizador para servir el tinto                                  | Paso 6                           |
-| `PTVASO`               | `TIME`           | Tiempo de activación de `TMR_VASO` (ej. T#2s)                      | Paso 1                           |
-| `PTCAFE`               | `TIME`           | Tiempo de `TMR_CAFE`                                               | Paso 3                           |
-| `PTAGUA`               | `TIME`           | Tiempo de `TMR_AGUA`                                               | Paso 4                           |
-| `PTMEZCLADOR`          | `TIME`           | Tiempo de `TMR_MEZCLADOR`                                          | Paso 5                           |
-| `PTTINTO`              | `TIME`           | Tiempo de `TMR_TINTO`                                              | Paso 6                           |
-| `TRIG`                 | `R_TRIG`         | Flanco positivo para contar vasos (evita múltiples incrementos)    | Paso 6                           |
-| `ESTADO_2`             | `BOOL`           | Activa la transición al paso 3                                     | Paso 2 → 3                       |
-| `ESTADO_3`             | `BOOL`           | Controla dispensación de café molido                               | Paso 3                           |
-| `ESTADO_4`             | `BOOL`           | Controla dispensación de agua caliente                             | Paso 4                           |
-| `ESTADO_5`             | `BOOL`           | Controla mezcla del café                                           | Paso 5                           |
-| `ESTADO_6`             | `BOOL`           | Controla servicio del tinto y conteo de vasos                      | Paso 6                           |
+### Temporizadores y parámetros de tiempo
+
+| **Variable**             | **Tipo**   | **Dirección en OpenPLC**                         | **Función**                        |
+|--------------------------|------------|--------------------------------------------------|-------------------------------------|
+| `TMR_VASO`               | `TON`      | `CONFIG0.RES0.INSTANCE0.TMR_VASO`                | Temporizador de vaso (2s)          |
+| `TMR_CAFE`               | `TON`      | `CONFIG0.RES0.INSTANCE0.TMR_CAFE`                | Temporizador de café (2s)          |
+| `TMR_AGUA`               | `TON`      | `CONFIG0.RES0.INSTANCE0.TMR_AGUA`                | Temporizador de agua caliente (2s) |
+| `TMR_MEZCLADOR`          | `TON`      | `CONFIG0.RES0.INSTANCE0.TMR_MEZCLADOR`           | Temporizador del mezclador (3s)    |
+| `TMR_TINTO`              | `TON`      | `CONFIG0.RES0.INSTANCE0.TMR_TINTO`               | Temporizador bomba de tinto (2s)   |
+| `PTVASO`                 | `TIME`     | `CONFIG0.RES0.INSTANCE0.PTVASO`                  | Tiempo de vaso                     |
+| `PTCAFE`                 | `TIME`     | `CONFIG0.RES0.INSTANCE0.PTCAFE`                  | Tiempo de café                     |
+| `PTAGUA`                 | `TIME`     | `CONFIG0.RES0.INSTANCE0.PTAGUA`                  | Tiempo de agua                     |
+| `PTMEZCLADOR`            | `TIME`     | `CONFIG0.RES0.INSTANCE0.PTMEZCLADOR`             | Tiempo del mezclador              |
+| `PTTINTO`                | `TIME`     | `CONFIG0.RES0.INSTANCE0.PTTINTO`                 | Tiempo de servir café              |
+
+### Estados del proceso
+
+| **Estado**      | **Tipo**   | **Dirección en OpenPLC**                     | **Descripción**                          |
+|------------------|------------|----------------------------------------------|------------------------------------------|
+| `ESTADO_2`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.ESTADO_2`            | Dispensar café                           |
+| `ESTADO_3`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.ESTADO_3`            | Dispensar agua                           |
+| `ESTADO_4`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.ESTADO_4`            | Activar mezclador                        |
+| `ESTADO_5`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.ESTADO_5`            | Activar bomba de tinto                   |
+| `ESTADO_6`       | `BOOL`     | `CONFIG0.RES0.INSTANCE0.ESTADO_6`            | Estado de conteo y reinicio              |
