@@ -12,7 +12,7 @@ Cada estado representa una fase del proceso de preparación de café.
 
 ---
 
-## Paso 1: Dispensación del vaso
+## Dispensación del vaso
 
 **Condición:**  
 El operador presiona el botón `BTN_INICIO`.
@@ -51,3 +51,11 @@ TMR_TINTO.Q ──(R) ESTADO_2
              └─(R) ESTADO_4
              └─(R) ESTADO_5
              └─(R) ESTADO_6
+
+
+## OpenPLC
+
+En OpenPLC el código quedo de la siguiente forma
+
+[Imprimiendo Printout.pdf](https://github.com/user-attachments/files/19561170/Imprimiendo.Printout.pdf)
+
