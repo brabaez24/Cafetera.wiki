@@ -1,7 +1,7 @@
 ## 📌 Menú de Documentación  
 
 📄 [Inicio](Home)  
-⚙️ [Descripción del Problema](Descripción-del-Problema)  
+⚙️ [Documentación](Documentación)  
 🎯 [Objetivos del Proyecto](Objetivos-del-Proyecto)  
 🛠️ [Diseño del Sistema](Diseño-del-Sistema)  
 📊 [Flujo de Operación](Flujo-de-Operación)  
