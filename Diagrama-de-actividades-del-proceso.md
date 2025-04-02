@@ -1,4 +1,4 @@
-## 🔄 Diagrama Secuencial del Proceso Automatizado
+## Diagrama Secuencial del Proceso Automatizado
 
 ```mermaid
 flowchart TD
