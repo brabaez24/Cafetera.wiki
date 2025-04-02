@@ -29,5 +29,16 @@ Al elaborar los diagramas de circuito eléctrico, utilizaste la simbología esta
 
 Durante la programación y comunicación entre OpenPLC y el Arduino Uno, aplicaste principios de ANSI/IEEE 802.3, que define los estándares para redes Ethernet, asegurando una comunicación eficiente y estandarizada entre dispositivos.​
 
-## Estándar 4
-## Estándar 5
+## Estándares de Interfaz Humano-Máquina (HMI)
+
+- **ISA-101 – Diseño de Interfaces Gráficas**
+
+En el desarrollo del HMI de la cafetera, seguiste las recomendaciones de ISA-101, enfocándote en:​
+
+* Proporcionar una representación clara del estado del sistema en tiempo real.​
+
+* Utilizar colores y símbolos intuitivos para indicar diferentes estados operativos.​
+
+* Mostrar información relevante, como tiempos de cada fase y el contador de vasos servidos, mejorando la interacción usuario-máquina.​
+
+
