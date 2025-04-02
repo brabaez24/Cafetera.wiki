@@ -8,4 +8,5 @@
 💾 [Definición de variables](Definición-de-variables)  
 📈 [Diagrama de actividades del proceso](Diagrama-de-actividades-del-proceso)  
 ✅ [Programación ladder documentada](Programación-ladder-documentada)  
+📄 [Referencias y tabla de contribuciones](Referencias-y-tabla-de-contribuciones)
 
