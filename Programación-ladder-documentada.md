@@ -26,6 +26,7 @@ En OpenPLC el código quedo de la siguiente forma
 
 En CODESYS el código Ladder es prácticamente igual al de OpenPLC con la diferencia de la realización del HMI quedando de la siguiente manera.
 
+![WhatsApp Image 2025-04-01 at 23 08 07](https://github.com/user-attachments/assets/78caf342-d1bd-4ab3-b43e-f5b136010f51)
 
 
 ## Dispensación del vaso
