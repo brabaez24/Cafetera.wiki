@@ -1,4 +1,4 @@
-# 🪜 Programación Ladder Documentada  
+# Programación Ladder Documentada  
 **Proyecto:** Automatización de máquina de café  
 **Entorno:** OpenPLC - Lenguaje Ladder (IEC 61131-3)  
 **Objetivo:** Automatizar la preparación de café desde la dispensación del vaso hasta el servicio del tinto, con control de errores y contador de producción.
