@@ -8,7 +8,26 @@ Utilizaste el lenguaje Ladder Diagram (LD) en plataformas como CODESYS y OpenPLC
 
 Al migrar la lógica a OpenPLC, consideraste los principios de IEC 61499, que establece un modelo para sistemas de control distribuido. Este estándar facilita la interoperabilidad y la reconfiguración de aplicaciones en sistemas distribuidos, permitiendo una mayor flexibilidad en la automatización industrial.
 
-## Estándar 2
-## Estándar 3
+## Estándares de Seguridad en Máquinas
+
+- **ISO 13849-1 – Seguridad de los Sistemas de Control**
+
+Implementaste medidas de seguridad, como el uso de sensores infrarrojos para detectar la posición del vaso antes de iniciar la dispensación. Esto cumple con ISO 13849-1, que especifica los requisitos de seguridad para los sistemas de control relacionados con la seguridad de las máquinas, reduciendo el riesgo de operaciones incorrectas o peligrosas.​
+
+- **IEC 60204-1 – Seguridad de Equipos Eléctricos**
+
+Al documentar las conexiones y mapear las salidas en el Arduino Uno, seguiste las directrices de IEC 60204-1, que aborda la seguridad de los sistemas eléctricos en máquinas. Esto garantiza una instalación eléctrica segura y confiable, minimizando riesgos de fallos eléctricos.
+
+
+## Estándares de Diseño Electrónico y Comunicación
+
+- **ISO 1219-2 – Simbología de Diagramas**
+
+Al elaborar los diagramas de circuito eléctrico, utilizaste la simbología estandarizada según ISO 1219-2, facilitando la comprensión y comunicación del diseño entre los miembros del equipo y otros profesionales. ​
+
+- * ANSI/IEEE 802.3 – Comunicación de Redes
+
+Durante la programación y comunicación entre OpenPLC y el Arduino Uno, aplicaste principios de ANSI/IEEE 802.3, que define los estándares para redes Ethernet, asegurando una comunicación eficiente y estandarizada entre dispositivos.​
+
 ## Estándar 4
 ## Estándar 5
