@@ -10,7 +10,23 @@
 La automatización se basa en una **secuencia de estados** controlados por condiciones temporizadas y sensores.  
 Cada estado representa una fase del proceso de preparación de café.
 
+
+
 ---
+
+## OpenPLC
+
+En OpenPLC el código quedo de la siguiente forma
+
+![Imprimiendo Printout_page-0001](https://github.com/user-attachments/assets/d1ec954f-f13e-4967-9814-c388042e6015)
+
+
+
+## CODESYS 
+
+En CODESYS el código Ladder es prácticamente igual al de OpenPLC con la diferencia de la realización del HMI quedando de la siguiente manera.
+
+
 
 ## Dispensación del vaso
 
@@ -23,18 +39,6 @@ Se activa el temporizador `TMR_VASO` durante 2 segundos (`PTVASO`).
 **Salida:**  
 Se activa `DISPENSADOR_VASO` mientras `TMR_VASO.Q` esté en alto.
 
-
-## OpenPLC
-
-En OpenPLC el código quedo de la siguiente forma
-
-
-
-
-
-## CODESYS 
-
-En CODESYS el código Ladder es prácticamente igual al de OpenPLC con la diferencia de la realización del HMI quedando de la siguiente manera.
 
 
 ```ladder
@@ -65,7 +69,3 @@ TMR_TINTO.Q ──(R) ESTADO_2
              └─(R) ESTADO_4
              └─(R) ESTADO_5
              └─(R) ESTADO_6
-
-
-ladder```
-
