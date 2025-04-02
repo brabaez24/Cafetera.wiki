@@ -6,5 +6,6 @@
 🛠️ [Restricciones de diseño identificadas](Restricciones-de-diseño-identificadas)  
 📊 [Diagramas de circuito eléctrico](Diagramas-de-circuito-eléctrico)  
 💾 [Definición de variables](Definición-de-variables)  
-✅ [Validación y Pruebas](Validación-y-Pruebas)  
 📈 [Diagrama de actividades del proceso](Diagrama-de-actividades-del-proceso)  
+✅ [Validación y Pruebas](Validación-y-Pruebas)  
+
