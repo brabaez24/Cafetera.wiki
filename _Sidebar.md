@@ -7,5 +7,5 @@
 📊 [Diagramas de circuito eléctrico](Diagramas-de-circuito-eléctrico)  
 💾 [Definición de variables](Definición-de-variables)  
 📈 [Diagrama de actividades del proceso](Diagrama-de-actividades-del-proceso)  
-✅ [Validación y Pruebas](Validación-y-Pruebas)  
+✅ [Programación ladder documentada](Programación-ladder-documentada)  
 
