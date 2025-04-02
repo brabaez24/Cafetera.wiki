@@ -25,7 +25,7 @@ Al documentar las conexiones y mapear las salidas en el Arduino Uno, seguiste la
 
 Al elaborar los diagramas de circuito eléctrico, utilizaste la simbología estandarizada según ISO 1219-2, facilitando la comprensión y comunicación del diseño entre los miembros del equipo y otros profesionales. ​
 
-- * ANSI/IEEE 802.3 – Comunicación de Redes
+- **ANSI/IEEE 802.3 – Comunicación de Redes
 
 Durante la programación y comunicación entre OpenPLC y el Arduino Uno, aplicaste principios de ANSI/IEEE 802.3, que define los estándares para redes Ethernet, asegurando una comunicación eficiente y estandarizada entre dispositivos.​
 
